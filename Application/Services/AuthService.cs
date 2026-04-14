@@ -1,13 +1,12 @@
 ﻿using Application.Common.DTOs;
 using Application.Common.Interfaces;
 using Domain.Models;
-using Infrastructure.Persistence.Repositries;
-using Infrastructure.Persistence.Repositries.Interfaces;
-using Persistence.JWT;
-using Persistence.Repositries;
 using System.Security.Cryptography;
 using System.Text;
 using BCrypt.Net;
+using Persistence.JWT;
+using Persistence.Repositries;
+using Infrastructure.Persistence.Repositries.Interfaces;
 
 namespace Application.Services
 {

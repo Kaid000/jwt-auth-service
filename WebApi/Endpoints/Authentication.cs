@@ -1,5 +1,4 @@
-﻿using Microsoft.AspNetCore.Routing;
-using Application.Common.Interfaces;
+﻿using Application.Common.Interfaces;
 using Infrastructure.Persistence.Repositries.Interfaces;
 using Domain.Models;
 using Application.Common.DTOs;
