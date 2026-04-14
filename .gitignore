@@ -1,0 +1,56 @@
+## =====================
+## Build results
+## =====================
+bin/
+obj/
+out/
+publish/
+
+## =====================
+## User-specific files
+## =====================
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## =====================
+## Visual Studio
+## =====================
+.vs/
+.vscode/
+
+## =====================
+## ASP.NET Core
+## =====================
+appsettings.Development.json
+appsettings.*.local.json
+
+## =====================
+## EF Core
+## =====================
+Migrations/*Designer.cs
+Migrations/*.snapshot
+
+## =====================
+## Logs
+## =====================
+*.log
+
+## =====================
+## OS files
+## =====================
+.DS_Store
+Thumbs.db
+
+## =====================
+## Secrets
+## =====================
+secrets.json
+*.key
+
+## =====================
+## Docker
+## =====================
+docker-compose.override.yml
